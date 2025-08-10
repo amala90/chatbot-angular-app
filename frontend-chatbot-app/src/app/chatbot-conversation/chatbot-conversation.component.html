@@ -1,0 +1,9 @@
+<div>
+    <div>
+        <app-message-list [messages]="conversationMessages"></app-message-list>
+    </div>
+    <hr/>
+    <div>
+        <app-message-input (onMessageSend)="sendQuestion($event)"></app-message-input>
+    </div>
+</div>

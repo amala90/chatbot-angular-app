@@ -1,0 +1,15 @@
+<div *ngFor="let chatbotMessage of messages" class="message-container">
+    <p class="m-0">
+        <b>
+        {{chatbotMessage.sentBy}}
+        </b>
+    </p>
+    <p class="m-0">
+        {{chatbotMessage.message}}
+    </p>
+    <p class="m-0">
+        <small>
+        {{chatbotMessage.date | date}}
+        </small>
+    </p>
+</div>

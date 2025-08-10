@@ -1,0 +1,11 @@
+<div style="display: flex; align-items: top;">
+<mat-form-field style="width: 100%; ">
+    <mat-label>Tapez votre question</mat-label>
+    <input matInput placeholder="" value="" [(ngModel)]="message">
+  </mat-form-field>
+  <div style="margin-left: auto; padding-top: 5px; margin-left: 15px">
+<button mat-icon-button type="button" (click)="sendMessage()">
+    <mat-icon>send</mat-icon>
+</button>
+</div>
+</div>

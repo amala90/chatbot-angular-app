@@ -1,0 +1,5 @@
+services:
+  web:
+    build: app/backend-api
+    ports:
+      - 80:80
